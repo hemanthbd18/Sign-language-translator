@@ -1,0 +1,117 @@
+hi=how are you|nice to meet you|good morning|what’s up
+hello=how are you|good to see you|what are you doing|where are you
+hey=how are you|how’s everything|what’s going on|long time no see
+
+how=are you|is everything|was your day|do you do
+good=morning|evening|night|job
+thank=you|so much|for helping|god
+thanks=a lot|for your support|for helping|so much
+please=help me|come here|give me|wait a minute
+
+i=am fine|need help|will do it|can try
+i’m=good|tired|happy|busy right now
+you=are welcome|did well|can do it|look great
+your=name|friend|help|idea
+we=are going|should go|will try|can do it
+
+can=you help|you come|I go|I see
+could=you please|you help me|you come here|I get that
+will=you come|you do it|you help|you call me
+would=you like|you mind|you please|you try
+should=I go|we wait|you do it|we start
+
+what=is your name|are you doing|do you mean|happened
+where=are you|is it|do you live|should I go
+when=will you come|can we meet|is your class|did it happen
+who=are you|did that|told you|is coming
+why=are you sad|did you go|are you late|not coming
+
+is=it ok|everything fine|this correct|that right
+are=you coming|you sure|you ready|they here
+was=good|nice|great|fine
+do=you know|it now|this|that
+did=you do it|you see that|it work|you understand
+
+my=name is|friend is|mother is|father is
+mine=is this|looks nice|is there|works fine
+this=is nice|is mine|is correct|is wrong
+that=is good|is bad|was funny|was great
+these=are nice|are mine|look good|are amazing
+those=are yours|look great|are fine|are good
+
+want=to eat|to go|to play|some water
+like=this|you|music|that
+love=you|this|it|my work
+miss=you|that day|my friends|my school
+
+see=you soon|you later|this|that
+go=home|out|now|there
+come=here|soon|fast|back
+wait=a minute|for me|here|please
+sit=down|here|with me|for a while
+stand=up|there|with me|still
+
+time=to go|to eat|is up|to sleep
+day=is nice|is almost over|was good|is long
+night=is dark|was peaceful|is silent|is cold
+morning=is fresh|is good|was calm|is bright
+
+eat=food|breakfast|lunch|dinner
+drink=water|tea|coffee|juice
+take=care|it easy|a seat|a break
+make=sure|it work|me happy|a call
+give=me that|me some water|your hand|a minute
+
+ok=thank you|see you|bye|done
+no=problem|thanks|way|need
+yes=please|sure|I agree|of course
+alright=then|thanks|let’s go|bye
+bye=see you|take care|good night|goodbye
+
+sorry=for that|please forgive|I was wrong|I missed it
+fine=thank you|I am ok|no issues|doing good
+great=job|idea|work|day
+awesome=work|idea|thanks|you did it
+beautiful=day|place|smile|picture
+nice=to meet you|idea|work|one
+
+happy=for you|birthday|to help|to see you
+sad=about it|today|to hear|moment
+angry=with me|at you|because of that|right now
+tired=of work|today|a little|now
+
+weather=is good|is bad|is hot|is cold
+today=is good|is busy|is nice|is hot
+tomorrow=I will go|is Sunday|is holiday|we will meet
+yesterday=was good|was fun|we met|was long
+
+let’s=go|do it|start|try again
+need=help|some time|to rest|a break
+help=me|him|her|please
+call=me|them|later|now
+talk=to me|later|about it|to him
+speak=slowly|clearly|to me|again
+hear=me|that|carefully|you out
+listen=to me|carefully|to music|to him
+
+understand=me|that|this|everything
+learn=slowly|every day|together|this
+study=hard|well|now|daily
+work=hard|smart|together|nicely
+play=games|outside|together|well
+
+read=books|this|that|daily
+write=this down|your name|a note|clearly
+open=the door|the window|this|that
+close=the door|the window|your eyes|that
+turn=on light|off fan|left|right
+
+sleep=well|now|early|tight
+wake=up|early|him|her
+get=ready|up|in|that
+put=it there|on table|away|down
+
+busy=now|today|these days|with work
+free=now|later|today|tomorrow
+late=for work|today|already|again
+early=morning|bird|to leave|to come
